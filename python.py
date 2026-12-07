@@ -2,3 +2,6 @@ a=10
 b=6
 sum=a+b
 print(sum)
+
+sub=a-b
+print(sub)
